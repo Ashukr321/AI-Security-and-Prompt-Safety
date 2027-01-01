@@ -1,0 +1,966 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 1246 326" data-reader-fit="width-first" data-reader-min-text="10" data-reader-primary-text="12" data-lifecycle-layout="main-path-v3" role="img" lang="en" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="standard" data-quality-gates="advisory" data-motion-choreography="walk" xmlns="http://www.w3.org/2000/svg" width="1246" height="326" data-theme="light" data-archify-bake="static">
+        <style><![CDATA[
+/*
+JetBrains Mono variable WOFF2 subsets from Google Fonts service revision v24.
+These fixed bytes are shared by the viewer and its SVG/raster exports.
+No local() source: an installed copy must not override the bundled font.
+Uncovered characters (including CJK) still use the system fallback stack.
+Upstream: https://github.com/JetBrains/JetBrainsMono
+
+cyrillic-ext    1664 bytes  sha256 9343de2ca5d9549f792e7962375af8efb0f320c7643bfd36c884b5a30e5c396f
+cyrillic        8892 bytes  sha256 4995a9a43ac659ec32fcd8b463755cd6a07b31a6e6b3894a6a153b661cf490e2
+greek           6800 bytes  sha256 49c3da6c9a2b279b0f1f860f5cfb1f5dc38d88a5c7be9c9b1837bbc4e3db6111
+vietnamese      5872 bytes  sha256 d44eb1936043a56038eb02dd70b243f379bef65783f94ec12f277550720411f1
+latin-ext      11596 bytes  sha256 9c38cb2d0d2d93c1ee6e21fa78db76f13ea7e15e15cc64214c7ca89b6aaa35c4
+latin          31340 bytes  sha256 2c32b9b3ee358c119e210f6f5195f9bd34894d78a785ff2e95d60e718e400af4
+
+Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://openfontlicense.org
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+    /* cyrillic-ext */
+    
+    /* cyrillic */
+    
+    /* greek */
+    
+    /* vietnamese */
+    
+    /* latin-ext */
+    
+    /* latin */
+    
+
+/*
+Excalifont Regular WOFF2 from Excalidraw (SIL Open Font License 1.1).
+Shared by hand-drawn presets (sketch, pastel, playbook, notebook) in the viewer
+and standalone SVG/raster exports. No local() source for deterministic rendering.
+Upstream: https://github.com/excalidraw/excalifont
+
+regular         24956 bytes  sha256 e4423b318e11432aff2e6e865e300b7ca270f92321a3f56632268fede01c1b48
+
+Copyright 2024 Excalidraw (https://github.com/excalidraw/excalifont)
+Licensed under the SIL Open Font License, Version 1.1 (full text above).
+*/
+
+svg { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', 'Noto Sans Mono CJK SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', monospace; }
+svg { font-family: 'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono','Noto Sans Mono CJK SC','PingFang SC','Hiragino Sans GB','Microsoft YaHei',monospace; }
+svg a.archify-drilldown-link { text-decoration: none; color: inherit; }
+svg .archify-drilldown-mark-disc { fill: #23a37b; stroke: #5eb29f; stroke-width: 1; }
+svg .archify-drilldown-mark-arrow { stroke: #ffffff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.c-grid { stroke: #e9edf2; fill: none; }
+.c-mask { fill: #ffffff; stroke: none; }
+.c-lane-rule { stroke: #cbd5e1; fill: none; opacity: 0.7; }
+.c-lane-wash { fill: rgba(248,250,252,0.65); stroke: none; }
+.c-frontend { fill: rgba(34,211,238,0.15); stroke: #0891b2; }
+.c-backend { fill: rgba(52,211,153,0.18); stroke: #059669; }
+.c-database { fill: rgba(167,139,250,0.2); stroke: #7c3aed; }
+.c-cloud { fill: rgba(251,191,36,0.18); stroke: #d97706; }
+.c-security { fill: rgba(251,113,133,0.15); stroke: #e11d48; }
+.c-messagebus { fill: rgba(251,146,60,0.15); stroke: #ea580c; }
+.c-external { fill: rgba(148,163,184,0.18); stroke: #64748b; }
+.t-primary { fill: #111827; }
+.t-heading { fill: #454d5d; }
+.t-muted { fill: #5b6474; }
+.t-dim { fill: #9aa3b2; }
+.t-frontend { fill: #0891b2; }
+.t-backend { fill: #059669; }
+.t-database { fill: #7c3aed; }
+.t-cloud { fill: #d97706; }
+.t-security { fill: #e11d48; }
+.t-messagebus { fill: #ea580c; }
+.t-external { fill: #64748b; }
+.t-edge-default { fill: #5b6474; }
+.t-edge-emphasis { fill: #059669; }
+.t-edge-security { fill: #b43b57; }
+.t-edge-dashed { fill: #6d4fc2; }
+svg[data-preset="classic"] .c-grid { stroke: transparent; }
+svg[data-preset="classic"][data-theme="light"] [data-node-id]>rect:not(.c-mask) { filter: drop-shadow(0 1px 2px rgba(15,23,42,0.045)) drop-shadow(0 6px 14px rgba(15,23,42,0.055)); }
+svg[data-preset="classic"][data-theme="light"][data-node-ui] [data-node-id]>rect { rx: 10px; }
+svg[data-preset="classic"] [data-node-card]>rect:is(.c-mask,[data-animate="node"]) { rx: 10px; }
+svg[data-preset="classic"] [data-node-card]>rect[data-animate="node"] { stroke-width: 1.1px; }
+svg[data-preset="classic"] [data-node-card]>rect.c-frontend[data-animate="node"] { fill: #f0f8fa; stroke: #0891b2; }
+svg[data-preset="classic"] [data-node-card]>rect.c-backend[data-animate="node"] { fill: #f0f9f6; stroke: #059669; }
+svg[data-preset="classic"] [data-node-card]>rect.c-database[data-animate="node"] { fill: #f8f5fe; stroke: #7c3aed; }
+svg[data-preset="classic"] [data-node-card]>rect.c-cloud[data-animate="node"] { fill: #fdf8f3; stroke: #d97706; }
+svg[data-preset="classic"] [data-node-card]>rect.c-security[data-animate="node"] { fill: #fef4f6; stroke: #e11d48; }
+svg[data-preset="classic"] [data-node-card]>rect.c-messagebus[data-animate="node"] { fill: #fef5f0; stroke: #ea580c; }
+svg[data-preset="classic"] [data-node-card]>rect.c-external[data-animate="node"] { fill: #f6f7f8; stroke: #64748b; }
+svg[data-preset="classic"][data-theme="light"][data-node-ui] g[data-edge-from]>rect.c-mask:not(.c-pill) { rx: 6px; stroke: none; }
+svg[data-preset="classic"][data-theme="light"] [data-edge-from] { stroke-linecap: round; stroke-linejoin: round; }
+svg[data-preset="classic"][data-theme="light"] .c-lane-wash { fill: rgba(17, 24, 39, 0.026); }
+svg[data-preset="classic"][data-theme="light"] .c-lane-rule { stroke: #e5e7eb; opacity: 1; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) { font-family: 'Excalifont','Xiaolai','Yuanti SC','Kaiti SC','STKaiti','Chalkboard SE','Segoe Print',cursive,sans-serif; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) text { font-family: 'Excalifont','Xiaolai','Yuanti SC','Kaiti SC','STKaiti','Chalkboard SE','Segoe Print',cursive,sans-serif; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .c-grid { stroke: transparent; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .t-primary { font-weight: 500; }
+svg[data-sketch-rendered] .tree-hue-root:has(>rect.sk-hide) .tree-label { fill: #111827 !important; }
+svg[data-sketch-rendered] .tree-hue-root:has(>rect.sk-hide) .tree-sublabel { fill: #5b6474 !important; }
+svg[data-sketch-rendered] [data-tree-stack] { opacity: 0; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-hide { opacity: 0 !important; }
+svg:is([data-preset="sketch"],[data-preset="playbook"]) [data-node-id]>rect.c-mask { rx: 10px; ry: 10px; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) g[data-edge-from]>rect.c-mask { fill: #ffffff; opacity: 0.9; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) g[data-edge-from]>rect.c-mask:not(.c-pill) { stroke: none; rx: 6px; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-stroke { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-edge { stroke-linecap: round; stroke-linejoin: round; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) path.sk-edge:not([data-change]):not([data-emphasis]):not([stroke-width]) { stroke-width: 2.05px; }
+svg:is([data-focus-active],[data-reach-active],[data-legend-preview-active],[data-relationship-direct-active],[data-intent-trace-active],[data-share-reach]) [data-sketch-edge-pass] { opacity: 0; }
+svg:is([data-focus-active],[data-reach-active],[data-legend-preview-active],[data-relationship-direct-active],[data-intent-trace-active],[data-share-reach]) [data-graph-role="connector-junctions"] { opacity: 0.2; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-fill { stroke: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-hachure { fill: none; stroke-linecap: round; opacity: 0.34; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-edge-default { stroke: #64748b; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-edge-emphasis { stroke: #059669; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-edge-security { stroke: #b43b57; stroke-dasharray: 8 6; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-edge-dashed { stroke: #6d4fc2; stroke-dasharray: 8 6; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-m-default { stroke: #64748b; fill: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-m-emphasis { stroke: #059669; fill: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-m-security { stroke: #b43b57; fill: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-m-dashed { stroke: #6d4fc2; fill: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-lane-fill { fill: rgba(248,250,252,0.65); }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-lane-stroke { stroke: #cbd5e1; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-shadow { fill: rgba(31,35,40,0.14); stroke: none; }
+svg:is([data-preset="sketch"],[data-preset="pastel"],[data-preset="playbook"],[data-preset="notebook"]) .sk-ink { stroke: #111827; }
+svg .semantic-sigil { fill: none; stroke: currentColor; stroke-width: 1.35; stroke-linecap: round; stroke-linejoin: round; opacity: 0.76; }
+svg .semantic-sigil>* { vector-effect: non-scaling-stroke; }
+svg .semantic-sigil .sigil-fill { fill: currentColor; stroke: none; }
+svg .s-frontend { color: #0891b2; }
+svg .s-backend { color: #059669; }
+svg .s-database { color: #7c3aed; }
+svg .s-cloud { color: #d97706; }
+svg .s-security { color: #e11d48; }
+svg .s-messagebus { color: #ea580c; }
+svg .s-external { color: #64748b; }
+svg [data-node-card] .semantic-sigil { stroke-width: 1.5; opacity: 1; }
+svg [data-node-card] .semantic-sigil>* { vector-effect: none; }
+svg .semantic-sigil .sigil-badge { stroke: none; }
+svg [data-node-card] .s-frontend { color: #0982a1; }
+svg .s-frontend .sigil-badge { fill: #e4f3f7; }
+svg [data-node-card] .s-backend { color: #068761; }
+svg .s-backend .sigil-badge { fill: #e4f3ef; }
+svg [data-node-card] .s-database { color: #6f36d5; }
+svg .s-database .sigil-badge { fill: #f1e9fd; }
+svg [data-node-card] .s-cloud { color: #c16c0a; }
+svg .s-cloud .sigil-badge { fill: #fbf0e4; }
+svg [data-node-card] .s-security { color: #c81c44; }
+svg .s-security .sigil-badge { fill: #fce6eb; }
+svg [data-node-card] .s-messagebus { color: #d0500f; }
+svg .s-messagebus .sigil-badge { fill: #fdede4; }
+svg [data-node-card] .s-external { color: #5a697f; }
+svg .s-external .sigil-badge { fill: #eef0f2; }
+svg .brand-mark-badge { fill: #fff; stroke: none; }
+svg .brand-mark-frame { fill: none; stroke: #cbd5e1; stroke-width: 0.8; vector-effect: non-scaling-stroke; }
+svg .brand-mark-fallback { fill: none; stroke: #475569; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round; }
+svg [data-detail-anchor] { transform-box: fill-box; transform-origin: center; }
+svg[data-focus-active] [data-focus-match][data-detail], svg[data-focus-active] [data-focus-match] [data-detail], svg[data-reach-active] [data-reach-match][data-detail], svg[data-reach-active] [data-reach-match] [data-detail], svg[data-legend-preview-active] [data-legend-preview-match][data-detail], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail], svg[data-intent-trace-active] [data-intent-trace-match][data-detail], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail], svg[data-relationship-preview-active] [data-relationship-preview][data-detail], svg[data-relationship-preview-active] [data-relationship-preview] [data-detail] { opacity: 1; }
+svg[data-focus-active] [data-focus-match] [data-detail-anchor], svg[data-reach-active] [data-reach-match] [data-detail-anchor], svg[data-legend-preview-active] [data-legend-preview-match] [data-detail-anchor], svg[data-intent-trace-active] [data-intent-trace-match] [data-detail-anchor], svg[data-relationship-preview-active] [data-relationship-preview] [data-detail-anchor] { transform: none; }
+.a-default { stroke: #64748b; fill: none; }
+.a-emphasis { stroke: #059669; fill: none; }
+.a-security { stroke: #b43b57; fill: none; stroke-dasharray: 5,5; }
+.a-dashed { stroke: #6d4fc2; fill: none; stroke-dasharray: 4,4; }
+.m-default { fill: #64748b; }
+.m-emphasis { fill: #059669; }
+.m-security { fill: #b43b57; }
+.m-dashed { fill: #6d4fc2; }
+svg .c-pill { stroke: #64748b; stroke-opacity: 0.3; stroke-width: .75px; }
+svg rect.c-pill[data-pill-multiline] { stroke: none; }
+svg .c-pill-emphasis { stroke: #059669; stroke-opacity: 0.4; }
+svg .c-pill-security { stroke: #b43b57; stroke-opacity: 0.4; }
+svg .c-pill-dashed { stroke: #6d4fc2; stroke-opacity: 0.4; }
+.c-change-swatch-added { fill: rgba(52,211,153,0.18); stroke: #059669; }
+.c-change-swatch-modified { fill: rgba(251,191,36,0.18); stroke: #d97706; }
+.c-change-swatch-removed { fill: rgba(251,113,133,0.15); stroke: #e11d48; }
+.c-change-badge-added { fill: #d2ece4; stroke: #059669; }
+.c-change-badge-modified { fill: #f8e7d2; stroke: #d97706; }
+.c-change-badge-removed { fill: #fad6de; stroke: #e11d48; }
+.c-change-swatch-removed { stroke-dasharray: 0.1,2.6; stroke-linecap: round; stroke-width: 1.4; }
+.c-change-swatch-unchanged { fill: #ffffff; stroke: #9aa3b2; }
+.t-change-added, .t-change-badge-added { fill: #059669; }
+.t-change-modified, .t-change-badge-modified { fill: #d97706; }
+.t-change-removed, .t-change-badge-removed { fill: #e11d48; }
+.m-change-added { fill: #059669; }
+.m-change-modified { fill: #d97706; }
+.m-change-removed { fill: #e11d48; }
+svg [data-change="added"]>:is(rect,circle,ellipse,polygon,path)[class^="c-"]:not(.c-mask) { stroke: #059669; stroke-width: 1.75; }
+svg [data-change="modified"]>:is(rect,circle,ellipse,polygon,path)[class^="c-"]:not(.c-mask) { stroke: #d97706; stroke-width: 1.75; }
+svg [data-change="removed"]>:is(rect,circle,ellipse,polygon,path)[class^="c-"]:not(.c-mask) { stroke: #e11d48; stroke-width: 1.6; stroke-dasharray: 0.1,3.4; stroke-linecap: round; }
+svg rect[data-change="added"][data-graph-role], svg [data-change="added"]>rect.c-lane-wash, svg [data-change="added"]>rect.c-lane-rule { stroke: #059669; stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="modified"][data-graph-role], svg [data-change="modified"]>rect.c-lane-wash, svg [data-change="modified"]>rect.c-lane-rule { stroke: #d97706; stroke-width: 1.25; stroke-dasharray: none; }
+svg rect[data-change="removed"][data-graph-role], svg [data-change="removed"]>rect.c-lane-wash, svg [data-change="removed"]>rect.c-lane-rule { stroke: #e11d48; stroke-width: 1.4; stroke-dasharray: 0.1,3.4; stroke-linecap: round; }
+svg path[data-change="added"][data-edge-from], svg [data-change="added"][data-edge-from]>path { stroke: #059669; stroke-width: 1.75; }
+svg path[data-change="modified"][data-edge-from], svg [data-change="modified"][data-edge-from]>path { stroke: #d97706; stroke-width: 1.75; }
+svg path[data-change="removed"][data-edge-from], svg [data-change="removed"][data-edge-from]>path { stroke: #e11d48; stroke-width: 1.6; stroke-dasharray: 0.1,3.4; stroke-linecap: round; }
+svg [data-change]:not([data-change="unchanged"])[data-edge-from]>text:not([data-detail]):not([class*="t-change-badge"]), svg [data-change]:not([data-change="unchanged"])[data-edge-from]>g>text:not([class*="t-change-badge"]) { fill: #111827; }
+svg [data-change="removed"], svg text[data-change="removed"] { opacity: 0.62; }
+svg [data-change="removed"]>text[data-node-label], svg [data-change="removed"][data-graph-role]>text, svg [data-change="removed"][data-edge-from] text, svg text[data-change="removed"], svg [data-er-row][data-change="removed"]>text, svg [data-class-row][data-change="removed"]>text { text-decoration: line-through; }
+svg [data-emphasis]>:is(rect,circle,ellipse,polygon,path)[class^="c-"]:not(.c-mask), svg path[data-emphasis][data-edge-from], svg [data-emphasis][data-edge-from]>path { stroke-width: 2.4; }
+svg [data-emphasis]>text[data-node-label] { font-weight: 800; }
+svg [data-change-context="subdued"] { opacity: 0.48; }
+svg [data-change-context="subdued"]>:is(rect,circle,ellipse,polygon,path)[class^="c-"]:not(.c-mask) { stroke-dasharray: none; }
+svg [data-node-id][data-change-context]>:is(rect,circle,ellipse,polygon,path):not(.c-mask,.wf-solid,.wf-span,.wf-open,.tree-root,.tree-branch,.tree-leaf,.cl-type,.er-table):is(.c-frontend,.c-backend,.c-database,.c-cloud,.c-security,.c-messagebus,.c-external) { fill: #f9f9fa !important; stroke: #b6bdc8 !important; }
+svg [data-node-id][data-change="added"]>:is(rect,circle,ellipse,polygon,path):not(.c-mask,.wf-solid,.wf-span,.wf-open,.tree-root,.tree-branch,.tree-leaf,.cl-type,.er-table):is(.c-frontend,.c-backend,.c-database,.c-cloud,.c-security,.c-messagebus,.c-external) { fill: #e4f3ef !important; stroke: #059669 !important; }
+svg [data-node-id][data-change="modified"]>:is(rect,circle,ellipse,polygon,path):not(.c-mask,.wf-solid,.wf-span,.wf-open,.tree-root,.tree-branch,.tree-leaf,.cl-type,.er-table):is(.c-frontend,.c-backend,.c-database,.c-cloud,.c-security,.c-messagebus,.c-external) { fill: #faefe1 !important; stroke: #d97706 !important; }
+svg [data-node-id][data-change="removed"]>:is(rect,circle,ellipse,polygon,path):not(.c-mask,.wf-solid,.wf-span,.wf-open,.tree-root,.tree-branch,.tree-leaf,.cl-type,.er-table):is(.c-frontend,.c-backend,.c-database,.c-cloud,.c-security,.c-messagebus,.c-external) { fill: #fdeff2 !important; stroke: #e11d48 !important; }
+svg path[data-change-context][data-edge-from]:is(.a-emphasis,.a-security,.a-dashed), svg [data-change-context][data-edge-from]>path:is(.a-emphasis,.a-security,.a-dashed) { stroke: #64748b; }
+svg [data-change-context][data-edge-from] text:is(.t-edge-emphasis,.t-edge-security,.t-edge-dashed) { fill: #5b6474; }
+svg g[data-composition-frame-kind]:is([data-change],[data-change-context])>[data-graph-role="structural-frame-label-mask"] { fill: #ffffff !important; stroke: #cbd5e1 !important; }
+svg g[data-composition-frame-kind]:is([data-change],[data-change-context])>text[data-boundary-label] { fill: #5b6474; }
+svg rect[data-graph-role="structural-frame"][data-change-context]:is(.c-security-group,.c-region) { stroke: #cbd5e1; }
+.c-activation-review { fill: #f1f2f4; stroke: #aeb5c1; }
+svg [data-legend-hit] { fill: transparent; stroke: transparent; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+svg [data-legend-count-badge] rect { fill: #ffffff; stroke: #e5e7eb; stroke-width: 1; vector-effect: non-scaling-stroke; }
+svg [data-legend-count-badge] text { fill: #5b6474; font-size: 8px; font-weight: 700; text-anchor: middle; }
+svg [data-legend-kind][data-legend-zero] { opacity: 0.44; }
+svg[data-legend-preview-active] [data-node-id], svg[data-legend-preview-active] [data-edge-from] { opacity: 0.11; }
+svg[data-legend-preview-active] [data-legend-preview-match] { opacity: 1; }
+svg[data-legend-preview-active] [data-legend-preview-peer] { opacity: 0.62; }
+svg[data-legend-preview-active] [data-legend-preview-selected] { filter: drop-shadow(0 0 8px #7c3aed); }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.11; }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(>[data-legend-preview-match])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-legend-preview-active] [data-graph-role="automatic-crossover"]:has(>[data-legend-preview-peer])>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.62; }
+svg[data-focus-active] [data-node-id], svg[data-focus-active] [data-edge-from] { opacity: 0.13; }
+svg[data-focus-active] [data-graph-role="automatic-crossover"]>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.13; }
+svg[data-focus-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-focus-active] [data-focus-match] { opacity: 1; }
+svg[data-focus-active] [data-graph-role="automatic-crossover"]:has(>[data-focus-match])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 10px #0891b2); }
+svg[data-reach-active] [data-node-id], svg[data-reach-active] [data-edge-from] { opacity: 0.09; }
+svg[data-reach-active] [data-graph-role="automatic-crossover"]>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.09; }
+svg[data-reach-active] [data-reach-match] { opacity: 1; }
+svg[data-reach-active] [data-graph-role="automatic-crossover"]:has(>[data-reach-match])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-reach-active="upstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #7c3aed); }
+svg[data-reach-active="downstream"] [data-reach-origin] { filter: drop-shadow(0 0 11px #059669); }
+svg[data-reach-active="upstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(124, 58, 237, 0.72)); }
+svg[data-reach-active="downstream"] [data-edge-from][data-reach-match] { filter: drop-shadow(0 0 4px rgba(5, 150, 105, 0.72)); }
+svg[data-preset="blueprint"][data-reach-active] [data-reach-origin], svg[data-preset="blueprint"][data-reach-active] [data-edge-from][data-reach-match] { filter: none; }
+svg[data-relationship-direct-active] [data-node-id], svg[data-relationship-direct-active] [data-edge-from] { opacity: 0.16; }
+svg[data-relationship-direct-active] [data-graph-role="automatic-crossover"]>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.16; }
+svg[data-relationship-direct-active] [data-relationship-preview], svg[data-relationship-direct-active] [data-relationship-preview-node] { opacity: 1; }
+svg[data-relationship-direct-active] [data-graph-role="automatic-crossover"]:has(>[data-relationship-preview])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-relationship-preview-active] [data-focus-match] { opacity: 0.18; }
+svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:has(>[data-focus-match])>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.18; }
+svg[data-relationship-preview-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-relationship-preview-active] [data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview-node] { opacity: 1; }
+svg[data-relationship-preview-active] [data-graph-role="automatic-crossover"]:has(>[data-relationship-preview])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-relationship-preview-active] [data-relationship-preview] { filter: drop-shadow(0 0 5px #059669); }
+svg[data-relationship-preview-active] [data-relationship-preview] path, svg[data-relationship-preview-active] path[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] line, svg[data-relationship-preview-active] line[data-relationship-preview], svg[data-relationship-preview-active] [data-relationship-preview] polyline, svg[data-relationship-preview-active] polyline[data-relationship-preview] { stroke-width: 2.75; }
+svg[data-relationship-preview-active] [data-relationship-preview-source] { filter: drop-shadow(0 0 7px #0891b2); }
+svg[data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 7px #7c3aed); }
+svg[data-intent-trace-active] [data-node-id] { fill-opacity: 0.2; stroke-opacity: 0.2; }
+svg [data-node-id]>.c-mask { fill-opacity: 1; }
+svg[data-intent-trace-active] [data-node-id][data-intent-trace-match] { fill-opacity: 1; stroke-opacity: 1; }
+svg[data-intent-trace-active] [data-edge-from] { opacity: 0.2; }
+svg[data-intent-trace-active] [data-graph-role="automatic-crossover"]>[data-graph-role="automatic-crossover-underlay"] { opacity: 0.2; }
+svg[data-intent-trace-active] [data-lifecycle-rail] { opacity: 0; }
+svg[data-intent-trace-active] [data-intent-trace-match] { opacity: 1; }
+svg[data-intent-trace-active] [data-graph-role="automatic-crossover"]:has(>[data-intent-trace-match])>[data-graph-role="automatic-crossover-underlay"] { opacity: 1; }
+svg[data-intent-trace-active] [data-intent-trace-selected] { filter: drop-shadow(0 0 10px #0891b2); }
+svg[data-preset="editorial"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 2px 2px rgba(17, 24, 39, 0.18)); }
+svg[data-preset="blueprint"][data-focus-active] [data-focus-selected] { filter: drop-shadow(0 0 3px #0891b2); }
+svg[data-preset="blueprint"][data-focus-active][data-reach-active] [data-focus-selected][data-reach-origin] { filter: none; }
+svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-source], svg[data-preset="blueprint"][data-relationship-preview-active] [data-relationship-preview-target] { filter: drop-shadow(0 0 3px #0891b2); }
+.c-security-group { fill: transparent; stroke: #e11d48; stroke-dasharray: 4,4; }
+.c-region { fill: rgba(251,191,36,0.05); stroke: #d97706; stroke-dasharray: 8,4; }
+.c-lane { fill: rgba(248,250,252,0.65); stroke: #cbd5e1; stroke-dasharray: 6,6; }
+svg[data-theme="light"] { --bg: #f4f5f7; --grid: #e9edf2; --canvas-dot: #e2e7ec; --text: #111827; --text-muted: #5b6474; --text-dim: #9aa3b2; --text-faint: #6b7280; --text-heading: #454d5d; --panel: #ffffff; --panel-border: #e5e7eb; --lane-fill: rgba(248,250,252,0.65); --lane-stroke: #cbd5e1; --arrow: #64748b; --arrow-emphasis: #059669; --arrow-security: #b43b57; --arrow-dashed: #6d4fc2; --edge-label: #5b6474; --mask: #ffffff; --sigil-fill-mix: 11%; --sigil-stroke-mix: 88%; --frontend-fill: rgba(34,211,238,0.15); --frontend-stroke: #0891b2; --backend-fill: rgba(52,211,153,0.18); --backend-stroke: #059669; --database-fill: rgba(167,139,250,0.2); --database-stroke: #7c3aed; --cloud-fill: rgba(251,191,36,0.18); --cloud-stroke: #d97706; --security-fill: rgba(251,113,133,0.15); --security-stroke: #e11d48; --messagebus-fill: rgba(251,146,60,0.15); --messagebus-stroke: #ea580c; --external-fill: rgba(148,163,184,0.18); --external-stroke: #64748b; --frontend-card-fill: #f0f8fa; --backend-card-fill: #f0f9f6; --database-card-fill: #f8f5fe; --cloud-card-fill: #fdf8f3; --security-card-fill: #fef4f6; --messagebus-card-fill: #fef5f0; --external-card-fill: #f6f7f8; --toolbar-bg: rgba(255,255,255,0.92); --toolbar-border: #cbd5e1; --toolbar-text: #334155; --toolbar-hover: #ffffff; --toolbar-menu-bg: #ffffff; --reader-accent: #077f9c; }
+]]></style><rect class="archify-bake-background" x="0" y="0" width="1246" height="326" fill="#f4f5f7"/><style>svg[data-lifecycle-layout] [data-legend-count-badge] text { font-size: 10px; }</style>
+        <title id="archify-diagram-title">Example Secure Request Flow</title>
+        <desc id="archify-diagram-description">Layered validation, permission-aware RAG, LLM boundary, output checks, and tool authorization</desc>
+        <!-- Definitions -->
+        <defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="9 3.5, 4.06 0.17, 3.55 0.06, 3.11 0.35, 3.01 0.86, 3.3 1.29, 6.57 3.5, 3.3 5.71, 3.01 6.14, 3.11 6.65, 3.55 6.94, 4.06 6.83" class="m-default" />
+          </marker>
+          <marker id="arrowhead-emphasis" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="9 3.5, 4.06 0.17, 3.55 0.06, 3.11 0.35, 3.01 0.86, 3.3 1.29, 6.57 3.5, 3.3 5.71, 3.01 6.14, 3.11 6.65, 3.55 6.94, 4.06 6.83" class="m-emphasis" />
+          </marker>
+          <marker id="arrowhead-security" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="9 3.5, 4.06 0.17, 3.55 0.06, 3.11 0.35, 3.01 0.86, 3.3 1.29, 6.57 3.5, 3.3 5.71, 3.01 6.14, 3.11 6.65, 3.55 6.94, 4.06 6.83" class="m-security" />
+          </marker>
+          <marker id="arrowhead-dashed" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="9 3.5, 4.06 0.17, 3.55 0.06, 3.11 0.35, 3.01 0.86, 3.3 1.29, 6.57 3.5, 3.3 5.71, 3.01 6.14, 3.11 6.65, 3.55 6.94, 4.06 6.83" class="m-dashed" />
+          </marker>
+          <marker id="edge-port-default" data-connector-port="" markerUnits="userSpaceOnUse" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto">
+            <circle cx="3" cy="3" r="2.4" class="m-default" />
+          </marker>
+          <marker id="edge-port-emphasis" data-connector-port="" markerUnits="userSpaceOnUse" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto">
+            <circle cx="3" cy="3" r="2.4" class="m-emphasis" />
+          </marker>
+          <marker id="edge-port-security" data-connector-port="" markerUnits="userSpaceOnUse" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto">
+            <circle cx="3" cy="3" r="2.4" class="m-security" />
+          </marker>
+          <marker id="edge-port-dashed" data-connector-port="" markerUnits="userSpaceOnUse" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="0" refY="3" orient="auto">
+            <circle cx="3" cy="3" r="2.4" class="m-dashed" />
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" class="c-grid" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+
+        <!-- Background Grid -->
+        <rect width="100%" height="100%" fill="url(#grid)" />
+
+        <!-- Composite phases -->
+
+
+        <!-- Transition paths -->
+        <g data-graph-role="automatic-crossover" style="--step:0">
+          <path data-graph-role="automatic-crossover-underlay" d="M 196 60 L 236 60" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="client" data-edge-to="auth_val" data-edge-key="0" data-composition-points="196,60;236,60" data-composition-crossover="halo" data-composition-independent="true" d="M 196 60 L 236 60" class="a-emphasis" data-animate="edge" style="--step:0" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:1">
+          <path data-graph-role="automatic-crossover-underlay" d="M 383 60 L 423 60" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="auth_val" data-edge-to="context_builder" data-edge-key="1" data-composition-points="383,60;423,60" data-composition-crossover="halo" data-composition-independent="true" d="M 383 60 L 423 60" class="a-emphasis" data-animate="edge" style="--step:1" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:2">
+          <path data-graph-role="automatic-crossover-underlay" d="M 541 92 L 541 184" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="context_builder" data-edge-to="rag_retrieval" data-edge-label="Retrieve" data-edge-key="2" data-composition-points="541,92;541,184" data-composition-crossover="halo" data-composition-independent="true" d="M 541 92 L 541 184" class="a-default" data-animate="edge" style="--step:2" stroke-width="1.2" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:3">
+          <path data-graph-role="automatic-crossover-underlay" d="M 625 184 L 625 92" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="rag_retrieval" data-edge-to="llm" data-edge-label="Chunks" data-edge-key="3" data-composition-points="625,184;625,92" data-composition-crossover="halo" data-composition-independent="true" d="M 625 184 L 625 92" class="a-default" data-animate="edge" style="--step:3" stroke-width="1.2" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:4">
+          <path data-graph-role="automatic-crossover-underlay" d="M 563 60 L 603 60" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="context_builder" data-edge-to="llm" data-edge-key="4" data-composition-points="563,60;603,60" data-composition-crossover="halo" data-composition-independent="true" d="M 563 60 L 603 60" class="a-emphasis" data-animate="edge" style="--step:4" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:5">
+          <path data-graph-role="automatic-crossover-underlay" d="M 743 60 L 783 60" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="llm" data-edge-to="output_val" data-edge-key="5" data-composition-points="743,60;783,60" data-composition-crossover="halo" data-composition-independent="true" d="M 743 60 L 783 60" class="a-emphasis" data-animate="edge" style="--step:5" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:6">
+          <path data-graph-role="automatic-crossover-underlay" d="M 928 60 L 996 60" fill="none" stroke="#ffffff" stroke-width="5.8" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="output_val" data-edge-to="safe_response" data-edge-label="Reply" data-edge-key="6" data-composition-points="928,60;996,60" data-composition-crossover="halo" data-composition-independent="true" d="M 928 60 L 996 60" class="a-emphasis" data-animate="edge" style="--step:6" stroke-width="1.8" marker-start="url(#edge-port-emphasis)" marker-end="url(#arrowhead-emphasis)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:7">
+          <path data-graph-role="automatic-crossover-underlay" d="M 861.3 92 L 861.3 184" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="output_val" data-edge-to="tool_request" data-edge-label="Tool call" data-edge-key="7" data-composition-points="861.3,92;861.3,184" data-composition-crossover="halo" data-composition-independent="true" d="M 861.3 92 L 861.3 184" class="a-default" data-animate="edge" style="--step:7" stroke-width="1.2" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:8">
+          <path data-graph-role="automatic-crossover-underlay" d="M 931.25 216 L 1029.25 216" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tool_request" data-edge-to="tool_exec" data-edge-label="Validated" data-edge-key="8" data-composition-points="931.25,216;1029.25,216" data-composition-crossover="halo" data-composition-independent="true" d="M 931.25 216 L 1029.25 216" class="a-default" data-animate="edge" style="--step:8" stroke-width="1.2" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+        <g data-graph-role="automatic-crossover" style="--step:9">
+          <path data-graph-role="automatic-crossover-underlay" d="M 1109.3 184 L 1109.3 92" fill="none" stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" pointer-events="none"/>
+          <path data-edge-from="tool_exec" data-edge-to="safe_response" data-edge-label="Audit" data-edge-key="9" data-composition-points="1109.3,184;1109.3,92" data-composition-crossover="halo" data-composition-independent="true" d="M 1109.3 184 L 1109.3 92" class="a-default" data-animate="edge" style="--step:9" stroke-width="1.2" marker-start="url(#edge-port-default)" marker-end="url(#arrowhead)"/>
+        </g>
+
+
+        <!-- States -->
+        <g id="node-client" data-node-id="client" data-node-label="Browser / Client" tabindex="0" role="button" aria-label="Focus Browser / Client, Request, Lifecycle state" aria-pressed="false" data-node-kind="start" data-node-sublabel="Request" data-node-context="Lifecycle state" data-node-card="">
+          <title>Browser / Client · Request · Lifecycle state</title>
+          <rect x="56" y="28" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="56" y="28" width="140" height="64" rx="8" class="c-frontend" data-animate="node" style="--step:0" stroke-width="1.5"/>
+          <g aria-hidden="true" data-lifecycle-initial-marker=""><circle cx="30" cy="60" r="4.5" style="fill: #059669"/><path d="M 34.5 60 L 49 60" class="a-emphasis" stroke-width="1.4"/><path d="M 48 56.5 L 55 60 L 48 63.5 Z" style="fill: #059669"/></g>
+          <text data-node-label="" data-detail-anchor="" x="68" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="122">Browser / Client</text>
+          <text data-detail="context" x="68" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="122">Request</text>
+        </g>
+
+        <g id="node-auth_val" data-node-id="auth_val" data-node-label="Auth &amp; Validation" tabindex="0" role="button" aria-label="Focus Auth &amp; Validation, AuthN, schema, safety, Lifecycle state" aria-pressed="false" data-node-kind="active" data-node-sublabel="AuthN, schema, safety" data-node-context="Lifecycle state" data-node-card="">
+          <title>Auth &amp; Validation · AuthN, schema, safety · Lifecycle state</title>
+          <rect x="236" y="28" width="147" height="64" rx="8" class="c-mask"/>
+          <rect x="236" y="28" width="147" height="64" rx="8" class="c-frontend" data-animate="node" style="--step:1" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="248" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="129">Auth &amp; Validation</text>
+          <text data-detail="context" x="248" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="129">AuthN, schema, safety</text>
+        </g>
+
+        <g id="node-context_builder" data-node-id="context_builder" data-node-label="Context Builder" tabindex="0" role="button" aria-label="Focus Context Builder, Isolate data, Lifecycle state" aria-pressed="false" data-node-kind="active" data-node-sublabel="Isolate data" data-node-context="Lifecycle state" data-node-card="">
+          <title>Context Builder · Isolate data · Lifecycle state</title>
+          <rect x="423" y="28" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="423" y="28" width="140" height="64" rx="8" class="c-frontend" data-animate="node" style="--step:2" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="435" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="122">Context Builder</text>
+          <text data-detail="context" x="435" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="122">Isolate data</text>
+        </g>
+
+        <g id="node-rag_retrieval" data-node-id="rag_retrieval" data-node-label="RAG Retrieval" tabindex="0" role="button" aria-label="Focus RAG Retrieval, Permission-aware, Lifecycle state" aria-pressed="false" data-node-kind="external" data-node-sublabel="Permission-aware" data-node-context="Lifecycle state" data-node-card="">
+          <title>RAG Retrieval · Permission-aware · Lifecycle state</title>
+          <rect x="513" y="184" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="513" y="184" width="140" height="64" rx="8" class="c-external" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="external" class="semantic-sigil s-external" transform="translate(522 210) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <rect x="2.5" y="5" width="8.5" height="8" rx="1.5"/>
+            <path d="M8 2.5h5.5V8M13.5 2.5 7.5 8.5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="542" y="211.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="105">RAG Retrieval</text>
+          <text data-detail="context" x="542" y="228" class="t-muted" font-size="10" text-anchor="start" data-card-width="105">Permission-aware</text>
+        </g>
+
+        <g id="node-llm" data-node-id="llm" data-node-label="LLM" tabindex="0" role="button" aria-label="Focus LLM, No privileged access, Lifecycle state" aria-pressed="false" data-node-kind="active" data-node-sublabel="No privileged access" data-node-context="Lifecycle state" data-node-card="">
+          <title>LLM · No privileged access · Lifecycle state</title>
+          <rect x="603" y="28" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="603" y="28" width="140" height="64" rx="8" class="c-frontend" data-animate="node" style="--step:3" stroke-width="1.5"/>
+          <text data-node-label="" data-detail-anchor="" x="615" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="122">LLM</text>
+          <text data-detail="context" x="615" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="122">No privileged access</text>
+        </g>
+
+        <g id="node-output_val" data-node-id="output_val" data-node-label="Output Check" tabindex="0" role="button" aria-label="Focus Output Check, Schema &amp; redaction, Lifecycle state" aria-pressed="false" data-node-kind="decision" data-node-sublabel="Schema &amp; redaction" data-node-context="Lifecycle state" data-node-card="">
+          <title>Output Check · Schema &amp; redaction · Lifecycle state</title>
+          <rect x="783" y="28" width="145" height="64" rx="8" class="c-mask"/>
+          <rect x="783" y="28" width="145" height="64" rx="8" class="c-database" data-animate="node" style="--step:4" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="decision" class="semantic-sigil s-database" transform="translate(792 54) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13.8 8 8 13.8 2.2 8Z"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="812" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="110">Output Check</text>
+          <text data-detail="context" x="812" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="110">Schema &amp; redaction</text>
+        </g>
+
+        <g id="node-safe_response" data-node-id="safe_response" data-node-label="Safe Response" tabindex="0" role="button" aria-label="Focus Safe Response, Audited reply, Lifecycle state" aria-pressed="false" data-node-kind="success" data-node-sublabel="Audited reply" data-node-context="Lifecycle state" data-node-card="">
+          <title>Safe Response · Audited reply · Lifecycle state</title>
+          <rect x="996" y="28" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="996" y="28" width="140" height="64" rx="8" class="c-backend" data-animate="node" style="--step:5" stroke-width="1.5"/>
+          <rect data-lifecycle-final-ring="" x="999" y="31" width="134" height="58" rx="5" class="c-backend" style="fill: none" stroke-width="1"/>
+          <g aria-hidden="true" data-semantic-sigil="success" class="semantic-sigil s-backend" transform="translate(1005 54) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <circle cx="8" cy="8" r="5.3"/>
+            <path d="m5.2 8 1.8 1.8 3.8-4"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="1025" y="55.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="105">Safe Response</text>
+          <text data-detail="context" x="1025" y="72" class="t-muted" font-size="10" text-anchor="start" data-card-width="105">Audited reply</text>
+        </g>
+
+        <g id="node-tool_request" data-node-id="tool_request" data-node-label="Tool Request" tabindex="0" role="button" aria-label="Focus Tool Request, AuthZ &amp; allowlist, Lifecycle state" aria-pressed="false" data-node-kind="decision" data-node-sublabel="AuthZ &amp; allowlist" data-node-context="Lifecycle state" data-node-card="">
+          <title>Tool Request · AuthZ &amp; allowlist · Lifecycle state</title>
+          <rect x="791.25" y="184" width="140" height="64" rx="8" class="c-mask"/>
+          <rect x="791.25" y="184" width="140" height="64" rx="8" class="c-database" data-animate="node" style="--step:8" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="decision" class="semantic-sigil s-database" transform="translate(800.25 210) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M8 2.2 13.8 8 8 13.8 2.2 8Z"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="820.25" y="211.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="105">Tool Request</text>
+          <text data-detail="context" x="820.25" y="228" class="t-muted" font-size="10" text-anchor="start" data-card-width="105">AuthZ &amp; allowlist</text>
+        </g>
+
+        <g id="node-tool_exec" data-node-id="tool_exec" data-node-label="Approve &amp; Execute" tabindex="0" role="button" aria-label="Focus Approve &amp; Execute, High-impact gate, Lifecycle state" aria-pressed="false" data-node-kind="waiting" data-node-sublabel="High-impact gate" data-node-context="Lifecycle state" data-node-card="">
+          <title>Approve &amp; Execute · High-impact gate · Lifecycle state</title>
+          <rect x="1029.25" y="184" width="160" height="64" rx="8" class="c-mask"/>
+          <rect x="1029.25" y="184" width="160" height="64" rx="8" class="c-cloud" data-animate="node" style="--step:9" stroke-width="1.5"/>
+          <g aria-hidden="true" data-semantic-sigil="waiting" class="semantic-sigil s-cloud" transform="translate(1038.25 210) scale(0.75)"><rect class="sigil-badge" x="-4" y="-4" width="24" height="24" rx="6.5"/>
+            <path d="M4 2.5h8M4 13.5h8M5 3c0 2.8 2 3.2 3 5-1 1.8-3 2.2-3 5M11 3c0 2.8-2 3.2-3 5 1 1.8 3 2.2 3 5"/>
+          </g>
+          <text data-node-label="" data-detail-anchor="" x="1058.25" y="211.5" class="t-primary" font-size="12" font-weight="600" text-anchor="start" data-card-width="125">Approve &amp; Execute</text>
+          <text data-detail="context" x="1058.25" y="228" class="t-muted" font-size="10" text-anchor="start" data-card-width="125">High-impact gate</text>
+        </g>
+
+        <!-- Transition labels -->
+        <g data-detail="context" data-edge-from="context_builder" data-edge-to="rag_retrieval" data-edge-label="Retrieve" data-edge-key="2">
+          <rect x="475" y="130" width="60" height="16" rx="8" class="c-mask c-pill c-pill-default"/>
+          <text x="505" y="141.5" class="t-muted" font-size="10" text-anchor="middle">Retrieve</text>
+        </g>
+        <g data-detail="context" data-edge-from="rag_retrieval" data-edge-to="llm" data-edge-label="Chunks" data-edge-key="3">
+          <rect x="631" y="130" width="48" height="16" rx="8" class="c-mask c-pill c-pill-default"/>
+          <text x="655" y="141.5" class="t-muted" font-size="10" text-anchor="middle">Chunks</text>
+        </g>
+        <g data-detail="context" data-edge-from="output_val" data-edge-to="safe_response" data-edge-label="Reply" data-edge-key="6">
+          <rect x="941" y="36.7" width="42" height="16" rx="8" class="c-mask c-pill c-pill-emphasis"/>
+          <text x="962" y="48.2" class="t-edge-emphasis" font-size="10" text-anchor="middle">Reply</text>
+        </g>
+        <g data-detail="context" data-edge-from="output_val" data-edge-to="tool_request" data-edge-label="Tool call" data-edge-key="7">
+          <rect x="867.3" y="130" width="66" height="16" rx="8" class="c-mask c-pill c-pill-default"/>
+          <text x="900.3" y="141.5" class="t-muted" font-size="10" text-anchor="middle">Tool call</text>
+        </g>
+        <g data-detail="context" data-edge-from="tool_request" data-edge-to="tool_exec" data-edge-label="Validated" data-edge-key="8">
+          <rect x="947.25" y="194" width="66" height="16" rx="8" class="c-mask c-pill c-pill-default"/>
+          <text x="980.25" y="205.5" class="t-muted" font-size="10" text-anchor="middle">Validated</text>
+        </g>
+        <g data-detail="context" data-edge-from="tool_exec" data-edge-to="safe_response" data-edge-label="Audit" data-edge-key="9">
+          <rect x="1115.3" y="130" width="42" height="16" rx="8" class="c-mask c-pill c-pill-default"/>
+          <text x="1136.3" y="141.5" class="t-muted" font-size="10" text-anchor="middle">Audit</text>
+        </g>
+
+        <!-- Legend -->
+        <g data-legend="" data-legend-bridge="">
+          <text x="40" y="274" class="t-primary" font-size="12" font-weight="650">Legend</text>
+          <g data-legend-semantic-kind="start" data-legend-kind="start" data-legend-label="initial state" data-legend-x="40" data-legend-baseline="294" data-legend-width="136">
+            <circle cx="44.5" cy="290.5" r="4.5" style="fill: #059669"/><path d="M 49 290.5 L 58 290.5" class="a-emphasis" stroke-width="1.4"/><path d="M 57 287 L 64 290.5 L 57 294 Z" style="fill: #059669"/>
+            <text x="74" y="294" class="t-muted" font-size="10" font-weight="500">initial state</text>
+          </g>
+          <g data-legend-semantic-kind="active" data-legend-kind="active" data-legend-label="active" data-legend-x="198" data-legend-baseline="294" data-legend-width="81">
+            <rect x="198" y="286" width="14" height="9" rx="2" class="c-frontend" stroke-width="1"/>
+            <text x="220" y="294" class="t-muted" font-size="10" font-weight="500">active</text>
+          </g>
+          <g data-legend-semantic-kind="waiting" data-legend-kind="waiting" data-legend-label="waiting" data-legend-x="301" data-legend-baseline="294" data-legend-width="87">
+            <rect x="301" y="286" width="14" height="9" rx="2" class="c-cloud" stroke-width="1"/>
+            <text x="323" y="294" class="t-muted" font-size="10" font-weight="500">waiting</text>
+          </g>
+          <g data-legend-semantic-kind="decision" data-legend-kind="decision" data-legend-label="decision" data-legend-x="410" data-legend-baseline="294" data-legend-width="93">
+            <rect x="410" y="286" width="14" height="9" rx="2" class="c-database" stroke-width="1"/>
+            <text x="432" y="294" class="t-muted" font-size="10" font-weight="500">decision</text>
+          </g>
+          <g data-legend-semantic-kind="success" data-legend-kind="success" data-legend-label="success" data-legend-x="525" data-legend-baseline="294" data-legend-width="87">
+            <rect x="525" y="286" width="14" height="9" rx="2" class="c-backend" stroke-width="1"/>
+            <text x="547" y="294" class="t-muted" font-size="10" font-weight="500">success</text>
+          </g>
+          <g data-legend-semantic-kind="external" data-legend-kind="external" data-legend-label="external" data-legend-x="634" data-legend-baseline="294" data-legend-width="93">
+            <rect x="634" y="286" width="14" height="9" rx="2" class="c-external" stroke-width="1"/>
+            <text x="656" y="294" class="t-muted" font-size="10" font-weight="500">external</text>
+          </g>
+          <g data-legend-semantic-kind="final" data-legend-x="749" data-legend-baseline="294" data-legend-width="93">
+            <rect x="749" y="286" width="14" height="9" rx="2" class="c-external" stroke-width="1"/><rect x="751.5" y="288.5" width="9" height="4" rx="1" class="c-external" style="fill: none" stroke-width="0.8"/>
+            <text x="773" y="294" class="t-muted" font-size="10" font-weight="500">final state</text>
+          </g>
+        </g>
+      <metadata id="archify-software-notices">NOTICE
+Archify
+Copyright (c) 2026 tt-a1i (Archify)
+Copyright (c) 2025 Cocoon AI
+
+Archify is distributed under the Apache License, Version 2.0 (LICENSE),
+except where a file, package manifest, or third-party notice specifies otherwise.
+The separately versioned DeepSeek Harness adapter remains MIT; its bundled
+Skill retains the license of the immutable source selected in release.json.
+
+Code and contributions received under the MIT License through pre-transition
+commit 82c7e0f089a02a4d514714adf37dc2061682da5f remain available under their
+original terms. Previously published releases keep their existing licenses. The complete historical MIT
+copyright and permission notice is preserved in LICENSE-MIT. This transition
+does not revoke existing MIT grants or assert a new patent grant on behalf
+of historical contributors.
+
+Archify originated from Cocoon-AI/architecture-diagram-generator:
+https://github.com/Cocoon-AI/architecture-diagram-generator
+
+Third-party components retain their own licenses; see THIRD_PARTY_NOTICES.md
+and the license files beside those components. Names and logos do not imply
+official endorsement, and the software license grants no general trademark
+permission.
+
+These software licenses cover Archify's embedded runtime and templates, not
+ownership of a user's authored content, business data, or source repository.
+
+LICENSE
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+LICENSE-MIT
+MIT License
+
+Copyright (c) 2026 tt-a1i (Archify)
+Copyright (c) 2025 Cocoon AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+THIRD_PARTY_NOTICES.md
+# Third-party notices
+
+Archify includes optional vector data for third-party brand marks. These marks
+are provided only to identify technologies and services in user-authored
+diagrams. Their inclusion does not imply sponsorship, endorsement, partnership,
+or affiliation with Archify.
+
+Archify's license and historical MIT grants are described in LICENSE, NOTICE,
+and LICENSE-MIT. The software license does not
+replace the copyright licenses, trademark policies, or brand guidelines that
+apply to third-party marks. Users are responsible for confirming that their
+particular use is permitted.
+
+## Simple Icons
+
+Most of the built-in vector paths and their metadata were generated from
+[Simple Icons 16.28.0](https://github.com/simple-icons/simple-icons/tree/16.28.0).
+Simple Icons makes its collection work available under
+[CC0 1.0 Universal](https://github.com/simple-icons/simple-icons/blob/16.28.0/LICENSE.md).
+
+As Simple Icons explains in its
+[disclaimer](https://github.com/simple-icons/simple-icons/blob/16.28.0/DISCLAIMER.md),
+CC0 for the collection does not mean that every underlying icon is CC0. License
+and brand-guideline metadata may be incomplete or change over time. The absence
+of an individual license entry is not a grant of permission.
+
+Archify embeds the selected icons as vector-path data and may render them in a
+user-selected color. The following individual licenses were recorded in the
+pinned Simple Icons 16.28.0 metadata:
+
+| Mark | Recorded source | Recorded license | Archify treatment |
+|---|---|---|---|
+| Angular | [Angular press kit](https://angular.dev/press-kit) | [`CC-BY-4.0`](https://creativecommons.org/licenses/by/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| Apache Airflow | [Apache logos](https://apache.org/logos) | [`Apache-2.0`](https://www.apache.org/licenses/LICENSE-2.0) | Embedded as vector-path data; Apache trademarks remain subject to the [ASF trademark policy](https://www.apache.org/foundation/marks/). |
+| Apache Kafka | [Apache logos](https://apache.org/logos) | [`Apache-2.0`](https://www.apache.org/licenses/LICENSE-2.0) | Embedded as vector-path data; Apache trademarks remain subject to the [ASF trademark policy](https://www.apache.org/foundation/marks/). |
+| .NET | [.NET brand repository](https://github.com/dotnet/brand/blob/c7d0f51b8ec59531332d05fb27a5b758a7a3d689/logo/dotnet-logo.svg) | [`CC0-1.0`](https://creativecommons.org/publicdomain/zero/1.0/) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| JavaScript | [JS community logo](https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg) | [`MIT`](https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/LICENSE) | Embedded as vector-path data; color may be changed by the authored diagram. |
+| Jenkins | [Jenkins artwork source](https://get.jenkins.io/art/) | [`CC-BY-SA-3.0`](https://creativecommons.org/licenses/by-sa/3.0/) | Embedded as vector-path data; color may be changed by the authored diagram. Jenkins retains its trademark rights. |
+| Rust | [Rust project](https://www.rust-lang.org) | [`CC-BY-SA-4.0`](https://creativecommons.org/licenses/by-sa/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. See the [Rust media guide](https://www.rust-lang.org/policies/media-guide). |
+| Vue.js | [Vue logo source](https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/logo.svg) | [`CC-BY-NC-SA-4.0`](https://creativecommons.org/licenses/by-nc-sa/4.0/) | Embedded as vector-path data; color may be changed by the authored diagram. The non-commercial and share-alike conditions remain applicable; see the [Vue artwork terms](https://github.com/vuejs/art/blob/a1c78b74569b70a25300925b4eacfefcc143b8f6/README.md). |
+
+The source, guideline, and known license fields for every packaged mark are
+preserved in `renderers/shared/generated-brand-marks.mjs`.
+
+## OpenAI mark
+
+The OpenAI vector path is recorded from the
+[OpenAI brand guidelines](https://openai.com/brand/), not from Simple Icons.
+Use remains subject to those current guidelines and any applicable trademark
+rights. Its inclusion does not state or imply endorsement by OpenAI.
+
+## JetBrains Mono
+
+Delivered Archify viewer artifacts embed the JetBrains Mono variable font
+subsets served by Google Fonts. For characters covered by these subsets, font
+selection does not depend on a network request or a locally installed copy.
+Uncovered characters (including CJK) still use the system fallback stack;
+browser and operating-system rasterization can differ.
+JetBrains Mono is maintained at
+[github.com/JetBrains/JetBrainsMono](https://github.com/JetBrains/JetBrainsMono)
+and is distributed under the SIL Open Font License 1.1. The complete license
+text is preserved in `assets/JetBrainsMono-OFL.txt` in the packaged Skill and
+in the font CSS carried by standalone HTML and SVG exports.
+
+## Excalifont
+
+Delivered Archify viewer artifacts also embed the Excalifont Regular WOFF2 font
+for the hand-drawn visual presets (`sketch`, `pastel`, `playbook`, and
+`notebook`). For characters covered by Excalifont, rendering does not depend on
+a network request or locally installed font; uncovered characters (including
+CJK) fall back to the local handwriting/system font stack. Excalifont is
+maintained at [github.com/excalidraw/excalifont](https://github.com/excalidraw/excalifont)
+by Excalidraw and distributed under the SIL Open Font License 1.1, whose
+complete text is preserved in `assets/JetBrainsMono-OFL.txt` and in the
+embedded font CSS carried by standalone HTML and SVG exports.
+
+## Pele
+
+The explainer renders Mermaid chart fences with an unmodified subset of
+[Pele 1.3.0](https://github.com/obsidianmd/pele), copyright (c) 2026 kepano,
+distributed under the MIT License. The subset and its license text are in
+`explainer/vendor/pele/` in the packaged Skill. Charts are rendered to static
+SVG when a page is built; delivered pages contain no Pele code.
+
+## No additional rights granted
+
+Brand names, logos, and trademarks remain the property of their respective
+owners. This notice records provenance and known terms; it does not grant rights
+that Archify does not hold, and it does not state that every packaged mark has
+been cleared for every commercial, promotional, or redistributive use.
+
+## Shared HTML parser
+
+Archify uses parse5 7.3.0 (MIT) and entities
+6.0.1 (BSD-2-Clause), bundled into `shared/vendor/html-parser.mjs`. The parser is
+not embedded in generated HTML. Pinned sources, rebuild instructions and the
+complete licenses are in `shared/vendor/`.
+
+## Code Analysis external diagnostics
+
+The Code Analysis module includes the unmodified
+[OASIS SARIF 2.1.0 schema](https://github.com/oasis-tcs/sarif-spec/blob/1742a253eb654bf8a4ed7c60eaef7412b2c23553/sarif-2.1/schema/sarif-schema-2.1.0.json)
+from revision `1742a253`. Its repository content is governed by the
+[OASIS license terms and policies](https://github.com/oasis-tcs/sarif-spec/blob/1742a253eb654bf8a4ed7c60eaef7412b2c23553/LICENSE.md),
+including RF on RAND Terms Mode. The original terms are preserved in
+`modules/code-analysis/import/vendor/OASIS-LICENSE.md` in the packaged Skill.
+
+The line-context fingerprint algorithm is adapted from
+[github/codeql-action](https://github.com/github/codeql-action/blob/592d162ba3b2f5a3411d2cbf01df9f82c492f269/src/fingerprints.ts),
+revision `592d162b`, copyright (c) 2020 GitHub, under the MIT License.
+The complete license is preserved in
+`modules/code-analysis/import/vendor/CODEQL-LICENSE.txt` in the packaged Skill.
+
+## Code Analysis Atlas 3D
+
+The Atlas 3D view includes the unmodified minified build of
+[three.js](https://github.com/mrdoob/three.js) r128 (`three@0.128.0` on npm,
+`build/three.min.js`), copyright 2010-2021 three.js authors, under the MIT
+License. It is embedded in the analysis page and runs only when Atlas 3D is
+opened. The complete license is preserved in
+`modules/code-analysis/overlay/vendor/THREE-LICENSE.txt` in the packaged Skill.</metadata></svg>

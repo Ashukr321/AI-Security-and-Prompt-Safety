@@ -1,0 +1,88 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": {
+    "title": "Example Secure Request Flow",
+    "subtitle": "Layered validation, permission-aware RAG, LLM boundary, output checks, and tool authorization",
+    "output": "secure-request-flow.html",
+    "visual_preset": "classic",
+    "feedback_links": false,
+    "animation": "none"
+  },
+  "mainPath": [
+    "client",
+    "auth_val",
+    "context_builder",
+    "llm",
+    "output_val",
+    "safe_response"
+  ],
+  "states": [
+    {
+      "id": "client",
+      "type": "start",
+      "label": "Browser / Client",
+      "sublabel": "Request"
+    },
+    {
+      "id": "auth_val",
+      "type": "active",
+      "label": "Auth & Validation",
+      "sublabel": "AuthN, schema, safety"
+    },
+    {
+      "id": "context_builder",
+      "type": "active",
+      "label": "Context Builder",
+      "sublabel": "Isolate data"
+    },
+    {
+      "id": "rag_retrieval",
+      "type": "external",
+      "label": "RAG Retrieval",
+      "sublabel": "Permission-aware"
+    },
+    {
+      "id": "llm",
+      "type": "active",
+      "label": "LLM",
+      "sublabel": "No privileged access"
+    },
+    {
+      "id": "output_val",
+      "type": "decision",
+      "label": "Output Check",
+      "sublabel": "Schema & redaction"
+    },
+    {
+      "id": "safe_response",
+      "type": "success",
+      "label": "Safe Response",
+      "sublabel": "Audited reply"
+    },
+    {
+      "id": "tool_request",
+      "type": "decision",
+      "label": "Tool Request",
+      "sublabel": "AuthZ & allowlist"
+    },
+    {
+      "id": "tool_exec",
+      "type": "waiting",
+      "label": "Approve & Execute",
+      "sublabel": "High-impact gate"
+    }
+  ],
+  "transitions": [
+    { "from": "client", "to": "auth_val" },
+    { "from": "auth_val", "to": "context_builder" },
+    { "from": "context_builder", "to": "rag_retrieval", "label": "Retrieve" },
+    { "from": "rag_retrieval", "to": "llm", "label": "Chunks" },
+    { "from": "context_builder", "to": "llm" },
+    { "from": "llm", "to": "output_val" },
+    { "from": "output_val", "to": "safe_response", "label": "Reply" },
+    { "from": "output_val", "to": "tool_request", "label": "Tool call" },
+    { "from": "tool_request", "to": "tool_exec", "label": "Validated" },
+    { "from": "tool_exec", "to": "safe_response", "label": "Audit" }
+  ]
+}

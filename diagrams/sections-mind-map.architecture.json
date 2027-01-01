@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "AI Security & Prompt Safety — Curriculum Map",
+    "subtitle": "Click any section node to open its documentation",
+    "output": "sections-mind-map.html",
+    "visual_preset": "classic",
+    "feedback_links": false,
+    "animation": "none",
+    "viewBox": [1280, 760]
+  },
+  "layout": {
+    "mode": "grid",
+    "origin": [40, 48],
+    "cols": 5,
+    "gapX": 30,
+    "gapY": 44,
+    "cellW": 216,
+    "cellH": 74
+  },
+  "components": [
+    { "id": "hub", "type": "security", "label": "AI Security & Prompt Safety", "sublabel": "17 sections · 150 topics", "row": 2, "col": 2, "size": [210, 74] },
+    { "id": "sec_00", "type": "backend", "label": "00 · Foundations", "sublabel": "Threat model & trust", "row": 0, "col": 0, "size": [186, 66] },
+    { "id": "sec_01", "type": "security", "label": "01 · Prompt Security", "sublabel": "Injection & jailbreaks", "row": 0, "col": 1, "size": [186, 66] },
+    { "id": "sec_02", "type": "security", "label": "02 · Guardrails", "sublabel": "Layered controls", "row": 0, "col": 2, "size": [186, 66] },
+    { "id": "sec_03", "type": "security", "label": "03 · OWASP LLM", "sublabel": "Top 10 risks", "row": 0, "col": 3, "size": [186, 66] },
+    { "id": "sec_04", "type": "frontend", "label": "04 · Input / Output", "sublabel": "Validation & encoding", "row": 0, "col": 4, "size": [186, 66] },
+
+    { "id": "sec_05", "type": "database", "label": "05 · RAG Security", "sublabel": "Retrieval & isolation", "row": 1, "col": 0, "size": [186, 66] },
+    { "id": "sec_06", "type": "backend", "label": "06 · AI Agent Security", "sublabel": "Tools, memory, MCP", "row": 1, "col": 1, "size": [186, 66] },
+    { "id": "sec_07", "type": "security", "label": "07 · Identity & API", "sublabel": "AuthN, AuthZ, secrets", "row": 1, "col": 3, "size": [186, 66] },
+    { "id": "sec_08", "type": "database", "label": "08 · Data Privacy", "sublabel": "PII & compliance", "row": 1, "col": 4, "size": [186, 66] },
+
+    { "id": "sec_09", "type": "cloud", "label": "09 · Supply Chain", "sublabel": "Models & deps", "row": 2, "col": 0, "size": [186, 66] },
+    { "id": "sec_10", "type": "security", "label": "10 · Red Teaming", "sublabel": "Testing & evals", "row": 2, "col": 4, "size": [186, 66] },
+
+    { "id": "sec_11", "type": "messagebus", "label": "11 · Monitoring & IR", "sublabel": "Logs, alerts, playbooks", "row": 3, "col": 0, "size": [186, 66] },
+    { "id": "sec_12", "type": "cloud", "label": "12 · Secure Arch", "sublabel": "Next.js, Node, CI/CD", "row": 3, "col": 1, "size": [186, 66] },
+    { "id": "sec_13", "type": "backend", "label": "13 · Practical Labs", "sublabel": "9 hands-on labs", "row": 3, "col": 3, "size": [186, 66] },
+    { "id": "sec_14", "type": "frontend", "label": "14 · Checklists", "sublabel": "Templates & audits", "row": 3, "col": 4, "size": [186, 66] },
+
+    { "id": "sec_15", "type": "external", "label": "15 · Glossary & Refs", "sublabel": "Standards & papers", "row": 4, "col": 1, "size": [186, 66] },
+    { "id": "sec_examples", "type": "external", "label": "Examples", "sublabel": "Prompts, tests, policies", "row": 4, "col": 3, "size": [186, 66] }
+  ],
+  "connections": [
+    { "from": "hub", "to": "sec_00", "variant": "default" },
+    { "from": "hub", "to": "sec_01", "variant": "default" },
+    { "from": "hub", "to": "sec_02", "variant": "default" },
+    { "from": "hub", "to": "sec_03", "variant": "default" },
+    { "from": "hub", "to": "sec_04", "variant": "default" },
+    { "from": "hub", "to": "sec_05", "variant": "default" },
+    { "from": "hub", "to": "sec_06", "variant": "default" },
+    { "from": "hub", "to": "sec_07", "variant": "default" },
+    { "from": "hub", "to": "sec_08", "variant": "default" },
+    { "from": "hub", "to": "sec_09", "variant": "default" },
+    { "from": "hub", "to": "sec_10", "variant": "default" },
+    { "from": "hub", "to": "sec_11", "variant": "default" },
+    { "from": "hub", "to": "sec_12", "variant": "default" },
+    { "from": "hub", "to": "sec_13", "variant": "default" },
+    { "from": "hub", "to": "sec_14", "variant": "default" },
+    { "from": "hub", "to": "sec_15", "variant": "default" },
+    { "from": "hub", "to": "sec_examples", "variant": "default" }
+  ]
+}
